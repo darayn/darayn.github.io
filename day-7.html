@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>day-7 — Dhanesh Phulphagar</title>
+  <meta name="description" content="A six-day hybrid muscle-building training plan with cardio and core, designed to fit into 90-minute sessions." />
+  <meta property="og:title" content="day-7 — Dhanesh Phulphagar" />
+  <meta property="og:description" content="Six days of strength, conditioning, cardio and core. One day to recover." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F5F4F0; --bg2:#ECEAE4; --ink:#111; --ink2:#333330; --muted:#888880; --rule:#D8D7D2; --blue:#0000EE; --green:#456B50; }
+    [data-theme="dark"] { --bg:#111110; --bg2:#1A1A18; --ink:#F0EFE9; --ink2:#C8C7C0; --muted:#888880; --rule:#2A2A28; --blue:#6699FF; --green:#9DBB9D; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--bg); color:var(--ink); font:16px/1.6 'DM Sans',sans-serif; -webkit-font-smoothing:antialiased; transition:background .25s,color .25s; }
+    a { color:inherit; }
+    nav { position:sticky; top:0; z-index:5; background:var(--bg); padding:20px 48px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--rule); }
+    .nav-logo,.nav-links a,.theme-btn,.eyebrow,.section-label,.day-meta,.exercise-head,.footer { font-family:'IBM Plex Mono',monospace; }
+    .nav-logo { font-size:13px; text-decoration:none; letter-spacing:-.02em; }
+    .nav-links { display:flex; align-items:center; gap:26px; }
+    .nav-links a,.theme-btn { font-size:11px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; color:var(--ink2); }
+    .nav-links a:hover,.theme-btn:hover { color:var(--blue); }
+    .theme-btn { border:0; background:none; cursor:pointer; }
+    main { max-width:1120px; margin:0 auto; padding:0 48px; }
+    .hero { padding:100px 0 62px; border-bottom:1px solid var(--rule); }
+    .eyebrow,.section-label { font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+    h1 { font:clamp(72px,14vw,160px)/.86 'DM Serif Display',serif; letter-spacing:-.055em; margin:24px 0 28px; }
+    h1 em { color:var(--green); font-weight:400; }
+    .intro { max-width:650px; font-size:17px; font-weight:300; color:var(--ink2); }
+    .hero-facts { display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+    .fact { padding:9px 12px; border:1px solid var(--rule); font:10px 'IBM Plex Mono',monospace; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+    .week { padding:38px 0 26px; }
+    .week-head { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:18px; }
+    h2 { font:clamp(32px,5vw,48px)/1 'DM Serif Display',serif; letter-spacing:-.03em; }
+    .week-head p { color:var(--muted); font:11px 'IBM Plex Mono',monospace; }
+    .week-grid { display:grid; grid-template-columns:repeat(6,1fr); border:1px solid var(--rule); }
+    .week-grid a { min-height:98px; padding:15px 12px; border-right:1px solid var(--rule); text-decoration:none; transition:background .2s; }
+    .week-grid a:last-child { border-right:0; }
+    .week-grid a:hover { background:var(--bg2); }
+    .week-grid b { display:block; font:11px 'IBM Plex Mono',monospace; color:var(--green); margin-bottom:10px; }
+    .week-grid span { display:block; font-size:13px; line-height:1.35; }
+    .day { padding:62px 0; border-top:1px solid var(--rule); scroll-margin-top:74px; }
+    .day-top { display:grid; grid-template-columns:170px 1fr auto; gap:24px; align-items:start; margin-bottom:28px; }
+    .day-index { font:12px 'IBM Plex Mono',monospace; color:var(--green); letter-spacing:.1em; }
+    .day-title { font:clamp(30px,4vw,46px)/1.05 'DM Serif Display',serif; letter-spacing:-.025em; }
+    .day-focus { font:10px 'IBM Plex Mono',monospace; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; margin-top:8px; }
+    .day-meta { color:var(--muted); font-size:10px; text-align:right; white-space:nowrap; }
+    .exercise-head { display:grid; grid-template-columns:1fr 105px 100px; padding:0 14px 9px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; font-size:9px; }
+    .exercise { display:grid; grid-template-columns:1fr 105px 100px; align-items:center; gap:12px; padding:13px 14px; border-top:1px solid var(--rule); }
+    .exercise:last-child { border-bottom:1px solid var(--rule); }
+    .exercise a { color:var(--ink); text-decoration:none; font-size:14px; font-weight:500; }
+    .exercise a:hover { color:var(--blue); text-decoration:underline; }
+    .exercise a::after { content:' ↗'; color:var(--muted); font:11px 'IBM Plex Mono',monospace; }
+    .prescription,.rest { font:11px 'IBM Plex Mono',monospace; color:var(--ink2); }
+    .rest { color:var(--muted); }
+    .day-note { margin:14px 0 0 14px; color:var(--muted); font-size:12px; font-weight:300; }
+    .recovery { margin:30px 0 90px; padding:28px; background:var(--bg2); display:grid; grid-template-columns:170px 1fr; gap:24px; }
+    .recovery h3 { font:30px 'DM Serif Display',serif; }
+    .recovery p { color:var(--ink2); font-size:14px; font-weight:300; max-width:650px; }
+    footer { border-top:1px solid var(--rule); padding:24px 48px; color:var(--muted); font:10px 'IBM Plex Mono',monospace; display:flex; justify-content:space-between; }
+    @media(max-width:760px) { nav { padding:16px 20px; } .nav-links { gap:14px; } .nav-links a:not(.day-link) { display:none; } main { padding:0 22px; } .hero { padding:76px 0 48px; } .week-grid { grid-template-columns:repeat(3,1fr); } .week-grid a:nth-child(3) { border-right:0; } .week-grid a:nth-child(-n+3) { border-bottom:1px solid var(--rule); } .day-top { grid-template-columns:1fr auto; gap:8px; } .day-index { grid-column:1/-1; } .day-meta { grid-column:2; grid-row:2; } .exercise-head,.exercise { grid-template-columns:1fr 76px 64px; } .exercise { gap:7px; padding:12px 8px; } .exercise a { font-size:13px; } .prescription,.rest { font-size:10px; } .recovery { grid-template-columns:1fr; gap:8px; padding:22px; } footer { padding:22px; } }
+    @media(max-width:430px) { .theme-btn { font-size:9px; } .nav-links { gap:10px; } .week-grid a { min-height:84px; padding:12px 9px; } .week-grid span { font-size:12px; } .exercise-head { padding-left:8px; padding-right:8px; font-size:8px; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">dhanesh/</a>
+    <div class="nav-links">
+      <a href="index.html">Portfolio</a>
+      <a href="#week" class="day-link">The week</a>
+      <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode">◐ <span id="theme-label">dark</span></button>
+    </div>
+  </nav>
+  <main>
+    <header class="hero">
+      <div class="eyebrow">personal training log · pune, india</div>
+      <h1>day<em>—7</em></h1>
+      <p class="intro">Six days of lifting, conditioning and deliberate recovery. Built around a simple goal: add muscle and strength while keeping my engine, core and movement in the picture. Sessions are planned to finish within 90 minutes.</p>
+      <div class="hero-facts"><span class="fact">6 training days</span><span class="fact">1 recovery day</span><span class="fact">90 min max / session</span><span class="fact">muscle gain · hybrid training</span></div>
+    </header>
+    <section class="week" id="week">
+      <div class="week-head"><h2>The week</h2><p>Tap a day to jump to the plan ↓</p></div>
+      <div class="week-grid">
+        <a href="#day1"><b>MON · 01</b><span>Upper strength</span></a>
+        <a href="#day2"><b>TUE · 02</b><span>Lower strength + core</span></a>
+        <a href="#day3"><b>WED · 03</b><span>Pull + easy cardio</span></a>
+        <a href="#day4"><b>THU · 04</b><span>Push + core</span></a>
+        <a href="#day5"><b>FRI · 05</b><span>Lower volume</span></a>
+        <a href="#day6"><b>SAT · 06</b><span>Hybrid conditioning</span></a>
+      </div>
+    </section>
+
+    <section class="day" id="day1">
+      <div class="day-top"><div class="day-index">DAY 01 / MONDAY</div><div><h2 class="day-title">Upper strength</h2><p class="day-focus">Chest · back · shoulders · arms</p></div><div class="day-meta">~85 MIN</div></div>
+      <div class="exercise-head"><span>Exercise · click for demo</span><span>Sets × reps</span><span>Rest</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=barbell+bench+press+proper+form" target="_blank" rel="noopener">Barbell bench press</a><span class="prescription">4 × 5–8</span><span class="rest">2–3 min</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=chest+supported+row+proper+form" target="_blank" rel="noopener">Chest-supported row</a><span class="prescription">4 × 6–10</span><span class="rest">2 min</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=incline+dumbbell+press+proper+form" target="_blank" rel="noopener">Incline dumbbell press</a><span class="prescription">3 × 8–12</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=lat+pulldown+proper+form" target="_blank" rel="noopener">Lat pulldown</a><span class="prescription">3 × 8–12</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=dumbbell+lateral+raise+proper+form" target="_blank" rel="noopener">Dumbbell lateral raise</a><span class="prescription">3 × 12–20</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=rope+triceps+pushdown+proper+form" target="_blank" rel="noopener">Rope triceps pushdown</a><span class="prescription">2 × 10–15</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=easy+stationary+bike+zone+2+cardio" target="_blank" rel="noopener">Easy bike · conversational pace</a><span class="prescription">15 min</span><span class="rest">Zone 2</span></div>
+      <p class="day-note">Allow 8 minutes to warm up and build to your first working set. Keep 1–2 good reps in reserve on the main lifts; finish cardio at a pace where you can talk.</p>
+    </section>
+
+    <section class="day" id="day2">
+      <div class="day-top"><div class="day-index">DAY 02 / TUESDAY</div><div><h2 class="day-title">Lower strength + core</h2><p class="day-focus">Quads · hamstrings · glutes · trunk</p></div><div class="day-meta">~80 MIN</div></div>
+      <div class="exercise-head"><span>Exercise · click for demo</span><span>Sets × reps</span><span>Rest</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=barbell+back+squat+proper+form" target="_blank" rel="noopener">Barbell back squat</a><span class="prescription">4 × 5–8</span><span class="rest">2–3 min</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=romanian+deadlift+proper+form" target="_blank" rel="noopener">Romanian deadlift</a><span class="prescription">3 × 6–10</span><span class="rest">2 min</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=leg+press+proper+form" target="_blank" rel="noopener">Leg press</a><span class="prescription">3 × 10–12</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=seated+leg+curl+proper+form" target="_blank" rel="noopener">Seated leg curl</a><span class="prescription">3 × 10–15</span><span class="rest">75 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=standing+calf+raise+proper+form" target="_blank" rel="noopener">Standing calf raise</a><span class="prescription">3 × 10–15</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=dead+bug+exercise+proper+form" target="_blank" rel="noopener">Dead bug</a><span class="prescription">3 × 8 / side</span><span class="rest">45 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=cable+Pallof+press+proper+form" target="_blank" rel="noopener">Pallof press</a><span class="prescription">3 × 10 / side</span><span class="rest">45 sec</span></div>
+      <p class="day-note">Brace before each squat rep. Keep core movements controlled; stop a set when you can no longer keep your trunk steady.</p>
+    </section>
+
+    <section class="day" id="day3">
+      <div class="day-top"><div class="day-index">DAY 03 / WEDNESDAY</div><div><h2 class="day-title">Pull + easy cardio</h2><p class="day-focus">Back · rear delts · biceps · aerobic base</p></div><div class="day-meta">~85 MIN</div></div>
+      <div class="exercise-head"><span>Exercise · click for demo</span><span>Sets × reps</span><span>Rest</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=assisted+pull+up+proper+form" target="_blank" rel="noopener">Pull-up (assisted if needed)</a><span class="prescription">3 × 6–10</span><span class="rest">2 min</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=single+arm+cable+row+proper+form" target="_blank" rel="noopener">Single-arm cable row</a><span class="prescription">3 × 8–12 / side</span><span class="rest">75 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=wide+grip+seated+cable+row+proper+form" target="_blank" rel="noopener">Seated cable row</a><span class="prescription">3 × 10–12</span><span class="rest">75 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=reverse+pec+deck+rear+delt+proper+form" target="_blank" rel="noopener">Reverse pec deck</a><span class="prescription">3 × 12–20</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=incline+dumbbell+bicep+curl+proper+form" target="_blank" rel="noopener">Incline dumbbell curl</a><span class="prescription">3 × 8–12</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=hammer+curl+proper+form" target="_blank" rel="noopener">Hammer curl</a><span class="prescription">2 × 10–15</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=zone+2+incline+treadmill+walking" target="_blank" rel="noopener">Incline walk / easy cycle · conversational pace</a><span class="prescription">18 min</span><span class="rest">Zone 2</span></div>
+      <p class="day-note">Keep the cardio genuinely easy: you should be able to speak in short sentences. Use a bike if incline walking bothers your joints.</p>
+    </section>
+
+    <section class="day" id="day4">
+      <div class="day-top"><div class="day-index">DAY 04 / THURSDAY</div><div><h2 class="day-title">Push + core</h2><p class="day-focus">Chest · shoulders · triceps · trunk</p></div><div class="day-meta">~80 MIN</div></div>
+      <div class="exercise-head"><span>Exercise · click for demo</span><span>Sets × reps</span><span>Rest</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=incline+smith+machine+press+proper+form" target="_blank" rel="noopener">Incline machine press</a><span class="prescription">3 × 8–12</span><span class="rest">2 min</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=machine+chest+press+proper+form" target="_blank" rel="noopener">Machine chest press</a><span class="prescription">3 × 10–12</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=seated+dumbbell+shoulder+press+proper+form" target="_blank" rel="noopener">Seated dumbbell shoulder press</a><span class="prescription">3 × 8–12</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=cable+lateral+raise+proper+form" target="_blank" rel="noopener">Cable lateral raise</a><span class="prescription">3 × 12–20</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=overhead+rope+triceps+extension+proper+form" target="_blank" rel="noopener">Overhead rope triceps extension</a><span class="prescription">3 × 10–15</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=plank+proper+form+exercise" target="_blank" rel="noopener">Front plank</a><span class="prescription">3 × 30–45 sec</span><span class="rest">45 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=hanging+knee+raise+proper+form" target="_blank" rel="noopener">Hanging knee raise</a><span class="prescription">3 × 8–12</span><span class="rest">60 sec</span></div>
+      <p class="day-note">If time is tight, alternate lateral raises with triceps extensions. Keep the plank crisp; finish before your lower back sags.</p>
+    </section>
+
+    <section class="day" id="day5">
+      <div class="day-top"><div class="day-index">DAY 05 / FRIDAY</div><div><h2 class="day-title">Lower volume</h2><p class="day-focus">Quads · glutes · hamstrings · calves</p></div><div class="day-meta">~80 MIN</div></div>
+      <div class="exercise-head"><span>Exercise · click for demo</span><span>Sets × reps</span><span>Rest</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=hack+squat+machine+proper+form" target="_blank" rel="noopener">Hack squat</a><span class="prescription">3 × 8–12</span><span class="rest">2 min</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=barbell+hip+thrust+proper+form" target="_blank" rel="noopener">Hip thrust</a><span class="prescription">3 × 8–12</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=Bulgarian+split+squat+proper+form" target="_blank" rel="noopener">Bulgarian split squat</a><span class="prescription">3 × 8–10 / leg</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=lying+leg+curl+proper+form" target="_blank" rel="noopener">Lying leg curl</a><span class="prescription">3 × 10–15</span><span class="rest">75 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=leg+extension+machine+proper+form" target="_blank" rel="noopener">Leg extension</a><span class="prescription">2 × 12–15</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=seated+calf+raise+proper+form" target="_blank" rel="noopener">Seated calf raise</a><span class="prescription">3 × 12–20</span><span class="rest">60 sec</span></div>
+      <p class="day-note">Use a controlled lowering phase and a comfortable range. Leave 1–3 reps in reserve; this is a volume day, not a max-out day.</p>
+    </section>
+
+    <section class="day" id="day6">
+      <div class="day-top"><div class="day-index">DAY 06 / SATURDAY</div><div><h2 class="day-title">Hybrid conditioning</h2><p class="day-focus">Full body · carries · short intervals</p></div><div class="day-meta">~75 MIN</div></div>
+      <div class="exercise-head"><span>Exercise · click for demo</span><span>Sets × reps</span><span>Rest</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=trap+bar+deadlift+proper+form" target="_blank" rel="noopener">Trap-bar deadlift (moderate)</a><span class="prescription">3 × 5</span><span class="rest">2 min</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=dumbbell+bench+press+proper+form" target="_blank" rel="noopener">Dumbbell bench press</a><span class="prescription">3 × 8–10</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=chest+supported+dumbbell+row+proper+form" target="_blank" rel="noopener">Chest-supported dumbbell row</a><span class="prescription">3 × 10</span><span class="rest">90 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=goblet+squat+proper+form" target="_blank" rel="noopener">Goblet squat</a><span class="prescription">2 × 12</span><span class="rest">75 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=farmer+carry+proper+form" target="_blank" rel="noopener">Farmer carry</a><span class="prescription">4 × 30 m</span><span class="rest">60 sec</span></div>
+      <div class="exercise"><a href="https://www.youtube.com/results?search_query=stationary+bike+intervals+beginner+workout" target="_blank" rel="noopener">Bike intervals · 1 min brisk / 2 min easy</a><span class="prescription">4 rounds</span><span class="rest">12 min</span></div>
+      <p class="day-note">Warm up on the bike for 5 minutes before the intervals. “Brisk” means challenging but controlled; finish feeling like you could do one more round.</p>
+    </section>
+
+    <aside class="recovery" id="day7">
+      <div><div class="section-label">DAY 07 / SUNDAY</div><h3>Recover.</h3></div>
+      <p>Take a full rest day or enjoy an easy walk and light mobility. Eat enough to support a gradual calorie surplus, include a protein source at each meal, and prioritize sleep. If fatigue or soreness is building, make this a real rest day and reduce next week’s volume.</p>
+    </aside>
+  </main>
+  <footer><span>day-7 · train with intent, recover with intent.</span><a href="index.html" style="color:inherit;text-decoration:none">Back to dhanesh/</a></footer>
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      document.getElementById('theme-label').textContent = next === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    }
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+      else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.setAttribute('data-theme', 'dark');
+      document.getElementById('theme-label').textContent = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    } catch (e) {}
+  </script>
+</body>
+</html>
